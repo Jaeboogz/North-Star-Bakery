@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <img src="assets/bakery-logo_c(1).png" alt="North Star Bakery logo"
+         width="140">
+    <nav aria-label="Primary">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About the Bakery</a></li>
+          <li><a href="contact.html" aria-current="page">Contact and Preorders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Contact and preorder requests</h1>
+    <p>Sample location: neighborhood shopping district.</p>
+    <p>Sample hours: Monday-Saturday, 7 a.m.-5 p.m.; Sunday, closed.</p>
+    <section class="card">
+      <h2>Send a request</h2>
+      <p>Required fields are marked (required). Pickup date is for preorders. Include at least 10 characters in your request details.</p>
+      <!-- Prototype: a server endpoint is needed to receive requests. -->
+      <form id="bakery-request" action="contact.html" method="post">
+        <fieldset>
+          <legend>Your contact details</legend>
+          <p><label for="name">Name (required)</label>
+            <input id="name" name="name" type="text" required aria-describedby="name-error">
+            <span class="field-error" id="name-error" hidden></span></p>
+          <p><label for="email">Email (required)</label>
+            <input id="email" name="email" type="email" required aria-describedby="email-error">
+            <span class="field-error" id="email-error" hidden></span></p>
+        </fieldset>
+        <fieldset>
+          <legend>Request details</legend>
+          <p><label for="request">Request type (required)</label>
+            <select id="request" name="request" required aria-describedby="request-error">
+              <option value="">Choose a request type</option>
+              <option value="preorder">Preorder</option>
+              <option value="question">General question</option>
+            </select>
+            <span class="field-error" id="request-error" hidden></span></p>
+          <p><label for="pickup">Preferred pickup date</label>
+            <input id="pickup" name="pickup" type="date"></p>
+          <p><label for="details">Item details or question (required)</label>
+            <textarea id="details" name="details" rows="4" required minlength="10" aria-describedby="details-error"></textarea>
+            <span class="field-error" id="details-error" hidden></span></p>
+          <p><label for="allergy">Allergy notes (optional)</label>
+            <textarea id="allergy" name="allergy" rows="3"></textarea></p>
+        </fieldset>
+        <button type="submit">Send bakery request</button>
+      </form>
+      <p class="form-note" id="form-note" role="status">This is a demonstration form; requests are not processed yet.</p>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery | Handmade for our neighborhood</p>
+    <p><a href="contact.html">Contact the bakery</a></p>
+  </footer>
+</body>
+</html>

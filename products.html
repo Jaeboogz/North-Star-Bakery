@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <img src="assets/bakery-logo_c(1).png" alt="North Star Bakery logo"
+         width="140">
+    <nav aria-label="Primary">
+      <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" aria-current="page">Products</a></li>
+          <li><a href="about.html">About the Bakery</a></li>
+          <li><a href="contact.html">Contact and Preorders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <h1>Our baked goods</h1>
+    <p>Sample prices are provided for planning. Request a quote for large orders.</p>
+    <section class="card favorites" id="favorites" hidden aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your bakery favorites</h2>
+      <p>Save the products you want to try or request for a future pickup.</p>
+      <div id="favorite-options" class="favorite-options" role="group" aria-label="Choose favorite products"></div>
+      <div id="favorite-summary" class="favorite-summary" aria-live="polite" aria-atomic="true">
+        <h3 id="favorite-count">Saved favorites (0)</h3>
+        <ul id="favorite-list"></ul>
+        <p id="favorite-status">Choose a product to start your list.</p>
+      </div>
+      <a href="contact.html" class="button">Request a preorder</a>
+    </section>
+    <div class="split">
+    <section class="card product-main">
+      <h2>Breads</h2>
+      <img class="product-photo" src="assets/bakery-bread_c(1).png"
+           alt="Assorted golden artisan bread loaves in a display" width="300">
+      <p>Rustic sourdough, country loaves and daily breads: $5-$10.</p>
+      <figure id="signature">
+        <img src="assets/bakery-signature-loaf_c(1).png"
+             alt="Round flour-dusted loaf resting on a cloth" width="300">
+        <figcaption>Our Signature Loaf: a rustic bread for sharing.</figcaption>
+      </figure>
+    </section>
+    <div>
+    <section class="card">
+      <h2>Pastries</h2>
+      <p>Cookies, croissants and seasonal pastries: $3-$6 each.</p>
+    </section>
+    <section class="card">
+      <h2>Cakes</h2>
+      <p>Celebration cakes with custom flavors: $25-$65 and up.</p>
+    </section>
+    <p><a class="button" href="contact.html">Request a preorder</a></p>
+    </div>
+    </div>
+  </main>
+  <footer>
+    <p>North Star Bakery | Handmade for our neighborhood</p>
+    <p><a href="contact.html">Contact the bakery</a></p>
+  </footer>
+</body>
+</html>
